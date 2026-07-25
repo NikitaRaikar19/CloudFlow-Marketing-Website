@@ -1,0 +1,121 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="utf-8" />
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0" />
+
+    <title>@ViewData["Title"]</title>
+
+    <meta name="description"
+          content="@ViewData["Description"]" />
+
+    <meta name="author"
+          content="CloudFlow" />
+
+    <meta name="robots"
+          content="index, follow" />
+
+    <!-- Open Graph -->
+
+    <meta property="og:title"
+          content="@ViewData["Title"]" />
+
+    <meta property="og:description"
+          content="@ViewData["Description"]" />
+
+    <meta property="og:type"
+          content="website" />
+
+    <meta property="og:site_name"
+          content="CloudFlow" />
+    <script type="application/ld+json">
+        {
+            "@@context": "https://schema.org",
+            "@@type": "Organization",
+            "name": "CloudFlow",
+            "url": "https://www.cloudflow.com",
+            "logo": "https://www.cloudflow.com/images/logo.png",
+            "description": "CloudFlow is a B2B project management and workflow automation platform.",
+            "email": "support@cloudflow.com",
+            "telephone": "+1-555-123-4567"
+        }
+    </script>
+
+    <link rel="stylesheet"
+          href="~/css/site.css"
+          asp-append-version="true" />
+
+</head>
+
+<body>
+
+    <header>
+
+        <nav class="navbar" aria-label="Main Navigation">
+
+            <div class="logo">
+                <a asp-controller="Home" asp-action="Index">
+                    CloudFlow
+                </a>
+            </div>
+
+            <ul class="nav-links">
+
+                <li>
+                    <a asp-controller="Home" asp-action="Index">
+                        Home
+                    </a>
+                </li>
+
+                <li>
+                    <a asp-controller="Home" asp-action="Product">
+                        Product
+                    </a>
+                </li>
+
+                <li>
+                    <a asp-controller="Home" asp-action="Pricing">
+                        Pricing
+                    </a>
+                </li>
+
+                <li>
+                    <a asp-controller="Home" asp-action="Contact">
+                        Contact
+                    </a>
+                </li>
+
+            </ul>
+
+        </nav>
+
+    </header>
+
+    <main>
+
+        @RenderBody()
+
+    </main>
+
+    <footer>
+
+        <p>© 2026 CloudFlow. All Rights Reserved.</p>
+
+        <p>
+            Built for
+            <a href="https://digitalheroesco.com"
+               target="_blank"
+               rel="noopener noreferrer">
+                Digital Heroes Training Task
+            </a>
+        </p>
+
+    </footer>
+    @RenderSection("Scripts", required: false)
+
+</body>
+
+</html>

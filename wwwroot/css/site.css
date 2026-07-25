@@ -1,0 +1,649 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #0f172a;
+    padding: 20px 60px;
+}
+
+.logo a {
+    color: white;
+    text-decoration: none;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+    .nav-links a {
+        color: white;
+        text-decoration: none;
+        font-size: 18px;
+    }
+
+        .nav-links a:hover {
+            color: #38bdf8;
+        }
+
+main {
+    min-height: 80vh;
+    padding: 50px;
+}
+
+footer {
+    background: #0f172a;
+    color: white;
+    text-align: center;
+    padding: 20px;
+
+
+}
+.hero {
+    background: linear-gradient(135deg,#2563eb,#1d4ed8);
+    color: white;
+    text-align: center;
+    padding: 100px 20px;
+}
+
+    .hero h1 {
+        font-size: 52px;
+        margin-bottom: 20px;
+    }
+
+    .hero p {
+        font-size: 20px;
+        max-width: 700px;
+        margin: auto;
+        margin-bottom: 35px;
+    }
+
+.hero-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.btn-primary,
+.btn-secondary {
+    padding: 15px 30px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.btn-primary {
+    background: white;
+    color: #2563eb;
+}
+
+.btn-secondary {
+    border: 2px solid white;
+    color: white;
+}
+
+.btn-primary:hover {
+    background: #f1f5f9;
+}
+
+.btn-secondary:hover {
+    background: white;
+    color: #2563eb;
+}
+.features {
+    padding: 80px 40px;
+    background: #f8fafc;
+    text-align: center;
+}
+
+    .features h2 {
+        font-size: 36px;
+        margin-bottom: 50px;
+        color: #1e293b;
+    }
+
+.feature-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.feature-card {
+    background: white;
+    width: 320px;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,.1);
+    transition: transform .3s;
+}
+
+    .feature-card:hover {
+        transform: translateY(-8px);
+    }
+
+    .feature-card h3 {
+        margin-bottom: 15px;
+        color: #2563eb;
+    }
+
+    .feature-card p {
+        color: #555;
+        line-height: 1.7;
+    }
+
+/* Trusted Companies */
+
+.trusted {
+    padding: 70px 20px;
+    text-align: center;
+}
+
+    .trusted h2 {
+        margin-bottom: 40px;
+        font-size: 34px;
+    }
+
+.company-logos {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.company {
+    background: white;
+    padding: 18px 35px;
+    border-radius: 8px;
+    font-weight: bold;
+    box-shadow: 0 3px 10px rgba(0,0,0,.1);
+}
+
+/* Statistics */
+
+.stats {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    background: #2563eb;
+    color: white;
+    padding: 70px 20px;
+}
+
+.stat-box {
+    text-align: center;
+    width: 200px;
+}
+
+    .stat-box h2 {
+        font-size: 42px;
+        margin-bottom: 10px;
+    }
+
+    .stat-box p {
+        font-size: 18px;
+    }
+
+/* Testimonials */
+
+.testimonials {
+    padding: 80px 40px;
+    background: #f8fafc;
+    text-align: center;
+}
+
+    .testimonials h2 {
+        font-size: 36px;
+        margin-bottom: 50px;
+    }
+
+.testimonial-container {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.testimonial-card {
+    width: 340px;
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,.1);
+}
+
+    .testimonial-card p {
+        font-style: italic;
+        margin-bottom: 20px;
+        line-height: 1.7;
+    }
+
+    .testimonial-card h4 {
+        color: #2563eb;
+        margin-bottom: 5px;
+    }
+
+    .testimonial-card span {
+        color: gray;
+    }
+
+/* Call To Action */
+
+.cta {
+    background: #0f172a;
+    color: white;
+    text-align: center;
+    padding: 90px 20px;
+}
+
+    .cta h2 {
+        font-size: 40px;
+        margin-bottom: 20px;
+    }
+
+    .cta p {
+        font-size: 18px;
+        margin-bottom: 35px;
+    }
+/* Product Hero */
+
+.product-hero {
+    background: #eff6ff;
+    padding: 100px 20px;
+    text-align: center;
+}
+
+    .product-hero h1 {
+        font-size: 48px;
+        margin-bottom: 20px;
+        color: #1e293b;
+    }
+
+    .product-hero p {
+        max-width: 750px;
+        margin: auto;
+        margin-bottom: 35px;
+        font-size: 20px;
+        line-height: 1.8;
+        color: #475569;
+    }
+
+/* Product Features */
+
+.product-features {
+    padding: 80px 20px;
+    text-align: center;
+}
+
+    .product-features h2 {
+        font-size: 36px;
+        margin-bottom: 50px;
+    }
+/* How It Works */
+
+.how-it-works {
+    padding: 80px 20px;
+    background: #f8fafc;
+    text-align: center;
+}
+
+    .how-it-works h2 {
+        margin-bottom: 50px;
+        font-size: 36px;
+    }
+
+.steps {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.step-card {
+    background: white;
+    width: 320px;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,.1);
+}
+
+.step-number {
+    width: 60px;
+    height: 60px;
+    background: #2563eb;
+    color: white;
+    margin: auto;
+    border-radius: 50%;
+    line-height: 60px;
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+/* Benefits */
+
+.benefits {
+    padding: 80px 20px;
+    text-align: center;
+}
+
+    .benefits h2 {
+        margin-bottom: 50px;
+        font-size: 36px;
+    }
+
+.benefit-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+}
+
+.benefit-item {
+    width: 350px;
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,.1);
+}
+
+/* Product CTA */
+
+.product-cta {
+    background: #2563eb;
+    color: white;
+    text-align: center;
+    padding: 90px 20px;
+}
+
+    .product-cta h2 {
+        font-size: 40px;
+        margin-bottom: 20px;
+    }
+
+    .product-cta p {
+        font-size: 18px;
+        margin-bottom: 35px;
+    }
+
+/* Pricing */
+
+.pricing-hero {
+    text-align: center;
+    padding: 80px 20px;
+    background: #eff6ff;
+}
+
+    .pricing-hero h1 {
+        font-size: 48px;
+        margin-bottom: 20px;
+    }
+
+    .pricing-hero p {
+        font-size: 20px;
+        color: #555;
+    }
+
+.pricing-plans {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    padding: 80px 20px;
+}
+
+.pricing-card {
+    background: white;
+    width: 340px;
+    padding: 40px;
+    border-radius: 12px;
+    text-align: center;
+    position: relative;
+    box-shadow: 0 5px 15px rgba(0,0,0,.1);
+}
+
+.featured {
+    border: 3px solid #2563eb;
+}
+
+.popular-badge {
+    position: absolute;
+    top: -15px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #2563eb;
+    color: white;
+    padding: 8px 18px;
+    border-radius: 20px;
+    font-size: 14px;
+}
+
+.price {
+    font-size: 42px;
+    margin: 25px 0;
+    color: #2563eb;
+}
+
+    .price span {
+        font-size: 18px;
+    }
+
+.pricing-card ul {
+    list-style: none;
+    margin: 30px 0;
+}
+
+.pricing-card li {
+    margin-bottom: 15px;
+}
+
+.comparison {
+    padding: 80px 20px;
+    text-align: center;
+}
+
+    .comparison table {
+        width: 100%;
+        max-width: 900px;
+        margin: auto;
+        border-collapse: collapse;
+    }
+
+    .comparison th,
+    .comparison td {
+        border: 1px solid #ddd;
+        padding: 15px;
+    }
+
+    .comparison th {
+        background: #2563eb;
+        color: white;
+    }
+/* FAQ */
+
+.faq {
+    padding: 80px 20px;
+    background: #f8fafc;
+}
+
+    .faq h2 {
+        text-align: center;
+        font-size: 36px;
+        margin-bottom: 50px;
+    }
+
+.faq-item {
+    max-width: 900px;
+    margin: 0 auto 25px;
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 5px 12px rgba(0,0,0,.08);
+}
+
+    .faq-item h3 {
+        color: #2563eb;
+        margin-bottom: 10px;
+    }
+
+    .faq-item p {
+        color: #555;
+        line-height: 1.7;
+    }
+/* Contact Page */
+
+.contact-hero {
+    text-align: center;
+    background: #eff6ff;
+    padding: 80px 20px;
+}
+
+    .contact-hero h1 {
+        font-size: 48px;
+        margin-bottom: 20px;
+    }
+
+    .contact-hero p {
+        font-size: 20px;
+        color: #555;
+    }
+
+.contact-section {
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    flex-wrap: wrap;
+    padding: 80px 20px;
+}
+
+.contact-info,
+.contact-form {
+    width: 450px;
+}
+
+    .contact-info h2,
+    .contact-form h2 {
+        margin-bottom: 25px;
+    }
+
+    .contact-info p {
+        margin-bottom: 18px;
+    }
+
+    .contact-form form {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .contact-form input,
+    .contact-form textarea {
+        margin-bottom: 20px;
+        padding: 15px;
+        border: 1px solid #ccc;
+        border-radius: 8px;
+        font-size: 16px;
+    }
+
+    .contact-form button {
+        border: none;
+        cursor: pointer;
+    }
+/* ===========================
+   Responsive Design
+=========================== */
+
+@media (max-width: 992px) {
+
+    .navbar {
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    .nav-links {
+        margin-top: 20px;
+        gap: 20px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero h1,
+    .product-hero h1,
+    .pricing-hero h1,
+    .contact-hero h1 {
+        font-size: 38px;
+    }
+
+    .hero p,
+    .product-hero p,
+    .pricing-hero p,
+    .contact-hero p {
+        font-size: 18px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .feature-container,
+    .testimonial-container,
+    .pricing-plans,
+    .steps,
+    .benefit-grid,
+    .stats,
+    .contact-section {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .feature-card,
+    .testimonial-card,
+    .pricing-card,
+    .benefit-item,
+    .step-card,
+    .contact-info,
+    .contact-form {
+        width: 90%;
+        max-width: 500px;
+    }
+
+    .comparison {
+        overflow-x: auto;
+    }
+
+        .comparison table {
+            min-width: 700px;
+        }
+}
+a:focus,
+button:focus,
+input:focus,
+textarea:focus {
+    outline: 3px solid #2563eb;
+    outline-offset: 3px;
+}
+footer a {
+    color: #38bdf8;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+    footer a:hover {
+        text-decoration: underline;
+    }

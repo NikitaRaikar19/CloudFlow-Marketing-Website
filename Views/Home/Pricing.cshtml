@@ -1,0 +1,199 @@
+﻿@{
+    ViewData["Title"] = "Pricing | CloudFlow";
+    ViewData["Description"] = "Choose the perfect CloudFlow pricing plan for your business.";
+}
+
+<section class="pricing-hero">
+
+    <h1>Simple, Transparent Pricing</h1>
+
+    <p>
+        Choose the plan that best fits your business needs.
+        Upgrade anytime as your business grows.
+    </p>
+
+</section>
+
+<section class="pricing-plans">
+
+    <div class="pricing-card">
+
+        <h2>Starter</h2>
+
+        <div class="price">$19<span>/month</span></div>
+
+        <ul>
+            <li>Up to 10 Users</li>
+            <li>Project Management</li>
+            <li>Email Support</li>
+            <li>5 GB Storage</li>
+        </ul>
+
+        <a asp-controller="Home"
+           asp-action="Contact"
+           class="btn-primary">
+            Get Started
+        </a>
+
+    </div>
+
+    <div class="pricing-card featured">
+
+        <div class="popular-badge">Most Popular</div>
+
+        <h2>Professional</h2>
+
+        <div class="price">$49<span>/month</span></div>
+
+        <ul>
+            <li>Up to 100 Users</li>
+            <li>Advanced Analytics</li>
+            <li>Workflow Automation</li>
+            <li>Priority Support</li>
+            <li>100 GB Storage</li>
+        </ul>
+
+        <a asp-controller="Home"
+           asp-action="Contact"
+           class="btn-primary">
+            Start Free Trial
+        </a>
+
+    </div>
+
+    <div class="pricing-card">
+
+        <h2>Enterprise</h2>
+
+        <div class="price">Custom</div>
+
+        <ul>
+            <li>Unlimited Users</li>
+            <li>Dedicated Account Manager</li>
+            <li>Unlimited Storage</li>
+            <li>Custom Integrations</li>
+            <li>24/7 Premium Support</li>
+        </ul>
+
+        <a asp-controller="Home"
+           asp-action="Contact"
+           class="btn-primary">
+            Contact Sales
+        </a>
+
+    </div>
+
+</section>
+<section class="comparison">
+
+    <h2>Compare Plans</h2>
+
+    <table>
+
+        <thead>
+
+            <tr>
+                <th>Feature</th>
+                <th>Starter</th>
+                <th>Professional</th>
+                <th>Enterprise</th>
+            </tr>
+
+        </thead>
+
+        <tbody>
+
+            <tr>
+                <td>Projects</td>
+                <td>25</td>
+                <td>Unlimited</td>
+                <td>Unlimited</td>
+            </tr>
+
+            <tr>
+                <td>Storage</td>
+                <td>5 GB</td>
+                <td>100 GB</td>
+                <td>Unlimited</td>
+            </tr>
+
+            <tr>
+                <td>Analytics</td>
+                <td>Basic</td>
+                <td>Advanced</td>
+                <td>Advanced</td>
+            </tr>
+
+            <tr>
+                <td>Support</td>
+                <td>Email</td>
+                <td>Priority</td>
+                <td>24/7 Dedicated</td>
+            </tr>
+
+        </tbody>
+
+    </table>
+
+</section>
+<section class="faq">
+
+    <h2>Frequently Asked Questions</h2>
+
+    <div class="faq-item">
+        <h3>Can I try CloudFlow before purchasing?</h3>
+        <p>Yes. We offer a 14-day free trial with full access to all Professional plan features.</p>
+    </div>
+
+    <div class="faq-item">
+        <h3>Can I upgrade my plan later?</h3>
+        <p>Absolutely. You can upgrade or downgrade your subscription at any time.</p>
+    </div>
+
+    <div class="faq-item">
+        <h3>Do you offer customer support?</h3>
+        <p>Yes. Every plan includes support, with priority support available on Professional and Enterprise plans.</p>
+    </div>
+
+    <div class="faq-item">
+        <h3>Is my business data secure?</h3>
+        <p>Yes. We use industry-standard encryption and security practices to protect your data.</p>
+    </div>
+
+</section>
+@section Scripts{
+
+    <script type="application/ld+json">
+        {
+            "@@context":"https://schema.org",
+            "@@type":"FAQPage",
+            "mainEntity":[
+                {
+                    "@@type":"Question",
+                    "name":"Can I try CloudFlow before purchasing?",
+                    "acceptedAnswer":{
+                        "@@type":"Answer",
+                        "text":"Yes. We offer a 14-day free trial."
+                    }
+                },
+                {
+                    "@@type":"Question",
+                    "name":"Can I upgrade my plan later?",
+                    "acceptedAnswer":{
+                        "@@type":"Answer",
+                        "text":"Yes. You can upgrade or downgrade at any time."
+                    }
+                },
+                {
+                    "@@type":"Question",
+                    "name":"Is my data secure?",
+                    "acceptedAnswer":{
+                        "@@type":"Answer",
+                        "text":"Yes. CloudFlow uses industry-standard security practices."
+                    }
+                }
+            ]
+        }
+    </script>
+
+}
