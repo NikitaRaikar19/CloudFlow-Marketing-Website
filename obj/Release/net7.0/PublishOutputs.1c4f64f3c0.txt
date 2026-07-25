@@ -1,0 +1,7 @@
+C:\Users\nikit\source\repos\CloudFlow\obj\Release\net7.0\PubTmp\Out\CloudFlow.exe
+C:\Users\nikit\source\repos\CloudFlow\obj\Release\net7.0\PubTmp\Out\appsettings.Development.json
+C:\Users\nikit\source\repos\CloudFlow\obj\Release\net7.0\PubTmp\Out\appsettings.json
+C:\Users\nikit\source\repos\CloudFlow\obj\Release\net7.0\PubTmp\Out\CloudFlow.dll
+C:\Users\nikit\source\repos\CloudFlow\obj\Release\net7.0\PubTmp\Out\CloudFlow.deps.json
+C:\Users\nikit\source\repos\CloudFlow\obj\Release\net7.0\PubTmp\Out\CloudFlow.runtimeconfig.json
+C:\Users\nikit\source\repos\CloudFlow\obj\Release\net7.0\PubTmp\Out\CloudFlow.pdb
